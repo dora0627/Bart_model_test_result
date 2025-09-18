@@ -1,0 +1,1918 @@
+[
+  {
+    "category": "single_intent",
+    "input": "開啟窗戶",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "開啟窗戶",
+    "separated_intents": "開啟窗戶",
+    "intent_list": [
+      "開啟窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "window",
+    "function": "open",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "raise temperature",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "raise temperature",
+    "separated_intents": "increase temperature",
+    "intent_list": [
+      "increase temperature"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "increase_temperature",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "啟動多媒體",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "啟動多媒體",
+    "separated_intents": "啟動多媒體",
+    "intent_list": [
+      "啟動多媒體"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "multimedia",
+    "function": "multimedia_start",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "螢幕向右",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "螢幕向右",
+    "separated_intents": "螢幕向右",
+    "intent_list": [
+      "螢幕向右"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "screen",
+    "function": "right",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "啟動收音機",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "啟動收音機",
+    "separated_intents": "啟動收音機",
+    "intent_list": [
+      "啟動收音機"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "multimedia",
+    "function": "radio_start",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "提高雨刷速度",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "提高雨刷速度",
+    "separated_intents": "提高雨刷速度",
+    "intent_list": [
+      "提高雨刷速度"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "wiper",
+    "function": "increase_speed",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "stop multimedia",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "stop multimedia",
+    "separated_intents": "stop multimedia",
+    "intent_list": [
+      "stop multimedia"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "multimedia",
+    "function": "multimedia_stop",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "停止聊天",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "停止聊天",
+    "separated_intents": "停止聊天",
+    "intent_list": [
+      "停止聊天"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "chat",
+    "function": "stop",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "switch to English",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "switch to English",
+    "separated_intents": "switch to English",
+    "intent_list": [
+      "switch to English"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "language",
+    "function": "switch_to_english",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "decrease temperature",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "decrease temperature",
+    "separated_intents": "decrease temperature",
+    "intent_list": [
+      "decrease temperature"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "decrease_temperature",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "funny story",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "funny story",
+    "separated_intents": "funny story",
+    "intent_list": [
+      "funny story"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "chat",
+    "function": "chat",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "turn on wipers",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "turn on wipers",
+    "separated_intents": "turn on wipers",
+    "intent_list": [
+      "turn on wipers"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "wiper",
+    "function": "start",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "flashing lights",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "flashing lights",
+    "separated_intents": "flashing lights",
+    "intent_list": [
+      "flashing lights"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "lighting",
+    "function": "flashing",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "increase fan speed",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "increase fan speed",
+    "separated_intents": "increase fan speed",
+    "intent_list": [
+      "increase fan speed"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "increase_fan_speed",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "turn off lights",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "turn off lights",
+    "separated_intents": "turn off lights",
+    "intent_list": [
+      "turn off lights"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "lighting",
+    "function": "stop",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "begin multimedia",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "begin multimedia",
+    "separated_intents": "begin multimedia",
+    "intent_list": [
+      "begin multimedia"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "multimedia",
+    "function": "multimedia_start",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "turn down fan speed",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "turn down fan speed",
+    "separated_intents": "turn down fan speed",
+    "intent_list": [
+      "turn down fan speed"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "decrease_fan_speed",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "turn up fan speed",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "turn up fan speed",
+    "separated_intents": "turn up fan speed",
+    "intent_list": [
+      "turn up fan speed"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "increase_fan_speed",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "turn on color changing effect",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "turn on color changing effect",
+    "separated_intents": "turn on color changing effect",
+    "intent_list": [
+      "turn on color changing effect"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "lighting",
+    "function": "cycle",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "navigation complete",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "navigation complete",
+    "separated_intents": "navigation complete",
+    "intent_list": [
+      "navigation complete"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "navigation",
+    "function": "stop",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "笑話",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "笑話",
+    "separated_intents": "笑話",
+    "intent_list": [
+      "笑話"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "chat",
+    "function": "chat",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "lower light brightness",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "lower light brightness",
+    "separated_intents": "lower light brightness",
+    "intent_list": [
+      "lower light brightness"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "lighting",
+    "function": "dim",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "關閉空調",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "關閉空調",
+    "separated_intents": "關閉空調",
+    "intent_list": [
+      "關閉空調"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "stop",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "設定目的地",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "設定目的地",
+    "separated_intents": "設定目的地",
+    "intent_list": [
+      "設定目的地"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "navigation",
+    "function": "set_destination",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "開燈",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "開燈",
+    "separated_intents": "開燈",
+    "intent_list": [
+      "開燈"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "lighting",
+    "function": "start",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "減少溫度",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "減少溫度",
+    "separated_intents": "減少溫度",
+    "intent_list": [
+      "減少溫度"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "decrease_temperature",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "提高音量",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "提高音量",
+    "separated_intents": "提高音量",
+    "intent_list": [
+      "提高音量"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "multimedia",
+    "function": "increase_volume",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "螢幕水平",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "螢幕水平",
+    "separated_intents": "螢幕水平",
+    "intent_list": [
+      "螢幕水平"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "screen",
+    "function": "horizontal",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "move screen down",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "move screen down",
+    "separated_intents": "move screen down",
+    "intent_list": [
+      "move screen down"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "screen",
+    "function": "down",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "啟動雨刷",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "啟動雨刷",
+    "separated_intents": "啟動雨刷",
+    "intent_list": [
+      "啟動雨刷"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "wiper",
+    "function": "start",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "turn off AC",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "turn off AC",
+    "separated_intents": "turn off AC",
+    "intent_list": [
+      "turn off AC"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "stop",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "screen left",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "screen left",
+    "separated_intents": "screen left",
+    "intent_list": [
+      "screen left"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "screen",
+    "function": "left",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "turn on air conditioning",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "turn on air conditioning",
+    "separated_intents": "turn on air conditioning",
+    "intent_list": [
+      "turn on air conditioning"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "start",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "關燈",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "關燈",
+    "separated_intents": "關燈",
+    "intent_list": [
+      "關燈"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "lighting",
+    "function": "stop",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "減慢雨刷速度",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "減慢雨刷速度",
+    "separated_intents": "減慢雨刷速度",
+    "intent_list": [
+      "減慢雨刷速度"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "wiper",
+    "function": "decrease_speed",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "關上窗戶",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "關上窗戶",
+    "separated_intents": "關上窗戶",
+    "intent_list": [
+      "關上窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "window",
+    "function": "close",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "降低燈光亮度",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "降低燈光亮度",
+    "separated_intents": "降低燈光亮度",
+    "intent_list": [
+      "降低燈光亮度"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "lighting",
+    "function": "dim",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "end chat",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "end chat",
+    "separated_intents": "end chat",
+    "intent_list": [
+      "end chat"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "chat",
+    "function": "stop",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "turn off radio",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "turn off radio",
+    "separated_intents": "turn off radio",
+    "intent_list": [
+      "turn off radio"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "multimedia",
+    "function": "radio_stop",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "打開窗戶",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "打開窗戶",
+    "separated_intents": "打開窗戶",
+    "intent_list": [
+      "打開窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "window",
+    "function": "open",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "dim the lights",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "dim the lights",
+    "separated_intents": "dim the lights",
+    "intent_list": [
+      "dim the lights"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "lighting",
+    "function": "dim",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "閃爍燈光",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "閃爍燈光",
+    "separated_intents": "閃爍燈光",
+    "intent_list": [
+      "閃爍燈光"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "lighting",
+    "function": "flashing",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "加快雨刷速度",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "加快雨刷速度",
+    "separated_intents": "加快雨刷速度",
+    "intent_list": [
+      "加快雨刷速度"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "wiper",
+    "function": "increase_speed",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "change to Chinese",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "change to Chinese",
+    "separated_intents": "change to Chinese",
+    "intent_list": [
+      "change to Chinese"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "language",
+    "function": "switch_to_chinese",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "螢幕右移",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "螢幕右移",
+    "separated_intents": "螢幕右移",
+    "intent_list": [
+      "螢幕右移"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "screen",
+    "function": "right",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "stop wipers",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "stop wipers",
+    "separated_intents": "stop wipers",
+    "intent_list": [
+      "stop wipers"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "wiper",
+    "function": "stop",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "turn screen",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "turn screen",
+    "separated_intents": "turn screen",
+    "intent_list": [
+      "turn screen"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "screen",
+    "function": "rotate",
+    "source_file": "en.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "開啟雨刷",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "開啟雨刷",
+    "separated_intents": "開啟雨刷",
+    "intent_list": [
+      "開啟雨刷"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "wiper",
+    "function": "start",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "降低音量",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "降低音量",
+    "separated_intents": "降低音量",
+    "intent_list": [
+      "降低音量"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "system": "multimedia",
+    "function": "decrease_volume",
+    "source_file": "tw.json"
+  },
+  {
+    "category": "single_intent",
+    "input": "lower temperature",
+    "expected_intents": 1,
+    "actual_intents": 1,
+    "reordered_text": "lower temperature",
+    "separated_intents": "lower temperature",
+    "intent_list": [
+      "lower temperature"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "system": "air_conditioning",
+    "function": "decrease_temperature",
+    "source_file": "en.json"
+  },
+  {
+    "category": "two_intents",
+    "input": "關燈和關閉收音機",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "關燈和關閉收音機",
+    "separated_intents": "關燈 | 關閉收音機",
+    "intent_list": [
+      "關燈",
+      "關閉收音機"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'lighting', 'text': '關燈'}, {'system': 'multimedia', 'text': '關閉收音機'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "降低音量並且關閉窗戶",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "降低音量並且關閉窗戶",
+    "separated_intents": "降低音量 | 關閉窗戶",
+    "intent_list": [
+      "降低音量",
+      "關閉窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'multimedia', 'text': '降低音量'}, {'system': 'window', 'text': '關閉窗戶'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開始聊天並且打開窗戶",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "開始聊天並且打開窗戶",
+    "separated_intents": "開始聊天 | 打開窗戶",
+    "intent_list": [
+      "開始聊天",
+      "打開窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'text': '開始聊天'}, {'system': 'window', 'text': '打開窗戶'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "turn off AC 關窗戶",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "turn off AC 關窗戶",
+    "separated_intents": "turn off AC | 關窗戶",
+    "intent_list": [
+      "turn off AC",
+      "關窗戶"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'air_conditioning', 'function': 'stop', 'text': 'turn off AC'}, {'system': 'window', 'function': 'close', 'text': '關窗戶'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "close the window and stop navigation",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "stop navigation close the window",
+    "separated_intents": "stop navigation | close the window",
+    "intent_list": [
+      "stop navigation",
+      "close the window"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'window', 'function': 'close', 'text': 'close the window'}, {'system': 'navigation', 'function': 'stop', 'text': 'stop navigation'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "turn off lights move screen right",
+    "expected_intents": 2,
+    "actual_intents": 1,
+    "reordered_text": "move screen right",
+    "separated_intents": "move screen right",
+    "intent_list": [
+      "move screen right"
+    ],
+    "language": "english",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'lighting', 'function': 'stop', 'text': 'turn off lights'}, {'system': 'screen', 'function': 'right', 'text': 'move screen right'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "start radiothen開始聊天",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "start radiothen開始聊天",
+    "separated_intents": "start radiothen | 開始聊天",
+    "intent_list": [
+      "start radiothen",
+      "開始聊天"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'radio', 'function': 'start', 'text': 'start radio'}, {'system': 'chat', 'function': 'start', 'text': '開始聊天'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "screen downas well as開收音機",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "screen downas well as開收音機",
+    "separated_intents": "screen down | 開收音機",
+    "intent_list": [
+      "screen down",
+      "開收音機"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'screen', 'function': 'down', 'text': 'screen down'}, {'system': 'radio', 'function': 'start', 'text': '開收音機'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "啟動雨刷和燈光閃爍",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "啟動雨刷和燈光閃爍",
+    "separated_intents": "啟動雨刷 | 燈光閃爍",
+    "intent_list": [
+      "啟動雨刷",
+      "燈光閃爍"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'wiper', 'text': '啟動雨刷'}, {'system': 'lighting', 'text': '燈光閃爍'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "螢幕向左接著降低溫度",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "螢幕向左接著降低溫度",
+    "separated_intents": "螢幕向左 | 降低溫度",
+    "intent_list": [
+      "螢幕向左",
+      "降低溫度"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕向左'}, {'system': 'air_conditioning', 'text': '降低溫度'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "啟動雨刷然後關閉導航",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "啟動雨刷然後關閉導航",
+    "separated_intents": "啟動雨刷 | 關閉導航",
+    "intent_list": [
+      "啟動雨刷",
+      "關閉導航"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'wiper', 'text': '啟動雨刷'}, {'system': 'navigation', 'text': '關閉導航'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "關閉窗戶然後啟動雨刷",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "關閉窗戶然後啟動雨刷",
+    "separated_intents": "關閉窗戶 | 啟動雨刷",
+    "intent_list": [
+      "關閉窗戶",
+      "啟動雨刷"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'window', 'text': '關閉窗戶'}, {'system': 'wiper', 'text': '啟動雨刷'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "增加音量還要打開窗戶",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "增加音量還要打開窗戶",
+    "separated_intents": "增加音量還要 | 打開窗戶",
+    "intent_list": [
+      "增加音量還要",
+      "打開窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'multimedia', 'text': '增加音量'}, {'system': 'window', 'text': '打開窗戶'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "調亮燈光還有make call",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "調亮燈光還有make call",
+    "separated_intents": "調亮燈光還 | make call",
+    "intent_list": [
+      "調亮燈光還",
+      "make call"
+    ],
+    "language": "mixed",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'lighting', 'function': 'brighten', 'text': '調亮燈光'}, {'system': 'phone', 'function': 'call', 'text': 'make call'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開始聊天然後開啟導航",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "開始聊天然後開啟導航",
+    "separated_intents": "開始聊天 | 開啟導航",
+    "intent_list": [
+      "開始聊天",
+      "開啟導航"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'text': '開始聊天'}, {'system': 'navigation', 'text': '開啟導航'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "turn on the lights and play music",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "turn on the lights play music",
+    "separated_intents": "turn on the lights | play music",
+    "intent_list": [
+      "turn on the lights",
+      "play music"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'lighting', 'function': 'start', 'text': 'turn on the lights'}, {'system': 'multimedia', 'function': 'multimedia_start', 'text': 'play music'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "停止雨刷也要關閉導航",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "停止雨刷也要關閉導航",
+    "separated_intents": "停止雨刷也要 | 關閉導航",
+    "intent_list": [
+      "停止雨刷也要",
+      "關閉導航"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'wiper', 'text': '停止雨刷'}, {'system': 'navigation', 'text': '關閉導航'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "warmer stop chat",
+    "expected_intents": 2,
+    "actual_intents": 1,
+    "reordered_text": "warmer stop chat",
+    "separated_intents": "warmer stop chat",
+    "intent_list": [
+      "warmer stop chat"
+    ],
+    "language": "english",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'air_conditioning', 'function': 'increase_temperature', 'text': 'warmer'}, {'system': 'chat', 'function': 'stop', 'text': 'stop chat'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "關燈和結束聊天",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "關燈和結束聊天",
+    "separated_intents": "關燈 | 結束聊天",
+    "intent_list": [
+      "關燈",
+      "結束聊天"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'lighting', 'text': '關燈'}, {'system': 'chat', 'text': '結束聊天'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "啟動導航 start chat",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "啟動導航 start chat",
+    "separated_intents": "啟動導航 | start chat",
+    "intent_list": [
+      "啟動導航",
+      "start chat"
+    ],
+    "language": "mixed",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'navigation', 'function': 'start_navigation', 'text': '啟動導航'}, {'system': 'chat', 'function': 'start', 'text': 'start chat'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "導航回家並且close window",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "導航回家並且close window",
+    "separated_intents": "導航回家 | close window",
+    "intent_list": [
+      "導航回家",
+      "close window"
+    ],
+    "language": "mixed",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'navigation', 'function': 'home', 'text': '導航回家'}, {'system': 'window', 'function': 'close', 'text': 'close window'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "調暗燈光還有暫停播放",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "調暗燈光還有暫停播放",
+    "separated_intents": "調暗燈光還 | 暫停播放",
+    "intent_list": [
+      "調暗燈光還",
+      "暫停播放"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'lighting', 'function': 'dim', 'text': '調暗燈光'}, {'system': 'multimedia', 'function': 'multimedia_stop', 'text': '暫停播放'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開啟導航也要結束聊天",
+    "expected_intents": 2,
+    "actual_intents": 1,
+    "reordered_text": "開啟導航也要結束聊天",
+    "separated_intents": "開啟導航也要結束聊天",
+    "intent_list": [
+      "開啟導航也要結束聊天"
+    ],
+    "language": "chinese",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'navigation', 'text': '開啟導航'}, {'system': 'chat', 'text': '結束聊天'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "make callplus開窗戶",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "make callplus開窗戶",
+    "separated_intents": "make call | 開窗戶",
+    "intent_list": [
+      "make call",
+      "開窗戶"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'phone', 'function': 'call', 'text': 'make call'}, {'system': 'window', 'function': 'open', 'text': '開窗戶'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "end chatalso螢幕向下",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "end chatalso螢幕向下",
+    "separated_intents": "end chat | 螢幕向下",
+    "intent_list": [
+      "end chat",
+      "螢幕向下"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'function': 'stop', 'text': 'end chat'}, {'system': 'screen', 'function': 'down', 'text': '螢幕向下'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "screen leftplusdim lights",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "screen leftplusdim lights",
+    "separated_intents": "screen left |dim lights",
+    "intent_list": [
+      "screen left",
+      "dim lights"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'screen', 'function': 'left', 'text': 'screen left'}, {'system': 'lighting', 'function': 'dim', 'text': 'dim lights'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開始播放 開雨刷",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "開始播放 開雨刷",
+    "separated_intents": "開始播放 | 開雨刷",
+    "intent_list": [
+      "開始播放",
+      "開雨刷"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'multimedia', 'function': 'multimedia_start', 'text': '開始播放'}, {'system': 'wiper', 'function': 'start', 'text': '開雨刷'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "螢幕向左同時關冷氣",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "螢幕向左同時關冷氣",
+    "separated_intents": "螢幕向左 | 關冷氣",
+    "intent_list": [
+      "螢幕向左",
+      "關冷氣"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕向左'}, {'system': 'air_conditioning', 'text': '關冷氣'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "screen leftalso開雨刷",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "screen leftalso開雨刷",
+    "separated_intents": "screen left | 開雨刷",
+    "intent_list": [
+      "screen left",
+      "開雨刷"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'screen', 'function': 'left', 'text': 'screen left'}, {'system': 'wiper', 'function': 'start', 'text': '開雨刷'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "make callas well asplay music",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "play music make call",
+    "separated_intents": "play music | make call",
+    "intent_list": [
+      "play music",
+      "make call"
+    ],
+    "language": "english",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'phone', 'function': 'call', 'text': 'make call'}, {'system': 'multimedia', 'function': 'multimedia_start', 'text': 'play music'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "螢幕向下還要關燈",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "螢幕向下還要關燈",
+    "separated_intents": "螢幕向下還要 | 關燈",
+    "intent_list": [
+      "螢幕向下還要",
+      "關燈"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕向下'}, {'system': 'lighting', 'text': '關燈'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "螢幕向左然後打開窗戶",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "螢幕向左然後打開窗戶",
+    "separated_intents": "螢幕向左 | 打開窗戶",
+    "intent_list": [
+      "螢幕向左",
+      "打開窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕向左'}, {'system': 'window', 'text': '打開窗戶'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "啟動導航 開雨刷",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "啟動導航 開雨刷",
+    "separated_intents": "啟動導航 | 開雨刷",
+    "intent_list": [
+      "啟動導航",
+      "開雨刷"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'navigation', 'function': 'start_navigation', 'text': '啟動導航'}, {'system': 'wiper', 'function': 'start', 'text': '開雨刷'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "warmerthen調暗燈光",
+    "expected_intents": 2,
+    "actual_intents": 1,
+    "reordered_text": "warmerthen調暗燈光",
+    "separated_intents": "warmerthen調暗燈光",
+    "intent_list": [
+      "warmerthen調暗燈光"
+    ],
+    "language": "english",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'air_conditioning', 'function': 'increase_temperature', 'text': 'warmer'}, {'system': 'lighting', 'function': 'dim', 'text': '調暗燈光'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開始聊天 stop wiper",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "開始聊天 stop wiper",
+    "separated_intents": "開始聊天 | stop wiper",
+    "intent_list": [
+      "開始聊天",
+      "stop wiper"
+    ],
+    "language": "mixed",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'function': 'start', 'text': '開始聊天'}, {'system': 'wiper', 'function': 'stop', 'text': 'stop wiper'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開始聊天然後關閉窗戶",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "開始聊天然後關閉窗戶",
+    "separated_intents": "開始聊天 | 關閉窗戶",
+    "intent_list": [
+      "開始聊天",
+      "關閉窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'function': 'start', 'text': '開始聊天'}, {'system': 'window', 'function': 'close', 'text': '關閉窗戶'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開始聊天 go home",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "開始聊天 go home",
+    "separated_intents": "開始聊天 | go home",
+    "intent_list": [
+      "開始聊天",
+      "go home"
+    ],
+    "language": "mixed",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'function': 'start', 'text': '開始聊天'}, {'system': 'navigation', 'function': 'home', 'text': 'go home'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開雨刷 start chat",
+    "expected_intents": 2,
+    "actual_intents": 1,
+    "reordered_text": "開雨刷 start chat",
+    "separated_intents": "開雨刷 start chat",
+    "intent_list": [
+      "開雨刷 start chat"
+    ],
+    "language": "english",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'wiper', 'function': 'start', 'text': '開雨刷'}, {'system': 'chat', 'function': 'start', 'text': 'start chat'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開始聊天同時螢幕向上",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "開始聊天同時螢幕向上",
+    "separated_intents": "開始聊天 | 螢幕向上",
+    "intent_list": [
+      "開始聊天",
+      "螢幕向上"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'text': '開始聊天'}, {'system': 'screen', 'text': '螢幕向上'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開啟收音機並調高溫度",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "開啟收音機並調高溫度",
+    "separated_intents": "開啟收音機 | 調高溫度",
+    "intent_list": [
+      "開啟收音機",
+      "調高溫度"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'multimedia', 'function': 'radio_start', 'text': '開啟收音機'}, {'system': 'air_conditioning', 'function': 'increase_temperature', 'text': '調高溫度'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "去公司 screen right",
+    "expected_intents": 2,
+    "actual_intents": 1,
+    "reordered_text": "去公司 screen right",
+    "separated_intents": "尻公司 screen right",
+    "intent_list": [
+      "尻公司 screen right"
+    ],
+    "language": "english",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'navigation', 'function': 'work', 'text': '去公司'}, {'system': 'screen', 'function': 'right', 'text': 'screen right'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開始聊天也要打開窗戶",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "開始聊天也要打開窗戶",
+    "separated_intents": "開始聊天也要 | 打開窗戶",
+    "intent_list": [
+      "開始聊天也要",
+      "打開窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'text': '開始聊天'}, {'system': 'window', 'text': '打開窗戶'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "打開空調以及開始聊天",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "打開空調以及開始聊天",
+    "separated_intents": "打開空調 | 開始聊天",
+    "intent_list": [
+      "打開空調",
+      "開始聊天"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'air_conditioning', 'function': 'start', 'text': '打開空調'}, {'system': 'chat', 'function': 'start', 'text': '開始聊天'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "導航到家還要關冷氣",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "導航到家還要關冷氣",
+    "separated_intents": "導航到家還要 | 關冷氣",
+    "intent_list": [
+      "導航到家還要",
+      "關冷氣"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'navigation', 'text': '導航到家'}, {'system': 'air_conditioning', 'text': '關冷氣'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "燈光調亮 play music",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "燈光調亮 play music",
+    "separated_intents": "燈光調亮 | play music",
+    "intent_list": [
+      "燈光調亮",
+      "play music"
+    ],
+    "language": "mixed",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'lighting', 'function': 'brighten', 'text': '燈光調亮'}, {'system': 'multimedia', 'function': 'multimedia_start', 'text': 'play music'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "螢幕旋轉接著關冷氣",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "螢幕旋轉接著關冷氣",
+    "separated_intents": "螢幕旋轉 | 關冷氣",
+    "intent_list": [
+      "螢幕旋轉",
+      "關冷氣"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕旋轉'}, {'system': 'air_conditioning', 'text': '關冷氣'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "screen downandvolume down",
+    "expected_intents": 2,
+    "actual_intents": 1,
+    "reordered_text": "screen downandvolume down",
+    "separated_intents": "screen downandvolume down",
+    "intent_list": [
+      "screen downandvolume down"
+    ],
+    "language": "english",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'screen', 'function': 'down', 'text': 'screen down'}, {'system': 'multimedia', 'function': 'volume_down', 'text': 'volume down'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "螢幕向下也要降低溫度",
+    "expected_intents": 2,
+    "actual_intents": 1,
+    "reordered_text": "螢幕向下也要降低溫度",
+    "separated_intents": "螢幕向下也要降低溫度",
+    "intent_list": [
+      "螢幕向下也要降低溫度"
+    ],
+    "language": "chinese",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕向下'}, {'system': 'air_conditioning', 'text': '降低溫度'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "關閉導航也要開始聊天",
+    "expected_intents": 2,
+    "actual_intents": 2,
+    "reordered_text": "關閉導航也要開始聊天",
+    "separated_intents": "關閉導航也要 | 開始聊天",
+    "intent_list": [
+      "關閉導航也要",
+      "開始聊天"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'navigation', 'text': '關閉導航'}, {'system': 'chat', 'text': '開始聊天'}]"
+  },
+  {
+    "category": "two_intents",
+    "input": "開始聊天和warmer",
+    "expected_intents": 2,
+    "actual_intents": 1,
+    "reordered_text": "開始聊天和warmer",
+    "separated_intents": "開始聊天和warmer",
+    "intent_list": [
+      "開始聊天和warmer"
+    ],
+    "language": "mixed",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'chat', 'function': 'start', 'text': '開始聊天'}, {'system': 'air_conditioning', 'function': 'increase_temperature', 'text': 'warmer'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "開燈播放音樂關閉窗戶",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "開燈播放音樂關閉窗戶",
+    "separated_intents": "開燈 | 播放音樂 | 關閉窗戶",
+    "intent_list": [
+      "開燈",
+      "播放音樂",
+      "關閉窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[]"
+  },
+  {
+    "category": "three_intents",
+    "input": "開啟導航提高音量開始聊天",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "開啟導航提高音量開始聊天",
+    "separated_intents": "開啟導航 | 提高音量 | 開始聊天",
+    "intent_list": [
+      "開啟導航",
+      "提高音量",
+      "開始聊天"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[]"
+  },
+  {
+    "category": "three_intents",
+    "input": "關閉空調停止雨刷調亮燈光",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "關閉空調停止雨刷調亮燈光",
+    "separated_intents": "關閉空調 | 停止雨刷 | 調亮燈光",
+    "intent_list": [
+      "關閉空調",
+      "停止雨刷",
+      "調亮燈光"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[]"
+  },
+  {
+    "category": "three_intents",
+    "input": "螢幕向上開始收音機增加風速",
+    "expected_intents": 3,
+    "actual_intents": 2,
+    "reordered_text": "螢幕向上開始收音機增加風速",
+    "separated_intents": "螢幕向上 | 開始收音機增加風速",
+    "intent_list": [
+      "螢幕向上",
+      "開始收音機增加風速"
+    ],
+    "language": "chinese",
+    "status": "FAIL",
+    "expected_tasks": "[]"
+  },
+  {
+    "category": "three_intents",
+    "input": "開啟導航打開窗戶增加音量",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "開啟導航打開窗戶增加音量",
+    "separated_intents": "開啟導航 | 打開窗戶 | 增加音量",
+    "intent_list": [
+      "開啟導航",
+      "打開窗戶",
+      "增加音量"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'navigation', 'text': '開啟導航'}, {'system': 'window', 'text': '打開窗戶'}, {'system': 'multimedia', 'text': '增加音量'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "開冷氣然後設定目的地接著調亮燈光",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "開冷氣然後設定目的地接著調亮燈光",
+    "separated_intents": "開冷氣 | 設定目的地 | 調亮燈光",
+    "intent_list": [
+      "開冷氣",
+      "設定目的地",
+      "調亮燈光"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'air_conditioning', 'text': '開冷氣'}, {'system': 'navigation', 'text': '設定目的地'}, {'system': 'lighting', 'text': '調亮燈光'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "結束聊天和減少風速以及螢幕向下",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "結束聊天和減少風速以及螢幕向下",
+    "separated_intents": "結束聊天 | 減少風速 | 螢幕向下",
+    "intent_list": [
+      "結束聊天",
+      "減少風速",
+      "螢幕向下"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'text': '結束聊天'}, {'system': 'air_conditioning', 'text': '減少風速'}, {'system': 'screen', 'text': '螢幕向下'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "螢幕向左開始聊天降低音量",
+    "expected_intents": 3,
+    "actual_intents": 2,
+    "reordered_text": "螢幕向左開始聊天降低音量",
+    "separated_intents": "螢幕向左 | 開始聊天降低音量",
+    "intent_list": [
+      "螢幕向左",
+      "開始聊天降低音量"
+    ],
+    "language": "chinese",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕向左'}, {'system': 'chat', 'text': '開始聊天'}, {'system': 'multimedia', 'text': '降低音量'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "結束聊天然後燈光閃爍接著開啟收音機",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "結束聊天然後燈光閃爍接著開啟收音機",
+    "separated_intents": "結束聊天 | 燈光閃爍 | 開啟收音機",
+    "intent_list": [
+      "結束聊天",
+      "燈光閃爍",
+      "開啟收音機"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'text': '結束聊天'}, {'system': 'lighting', 'text': '燈光閃爍'}, {'system': 'multimedia', 'text': '開啟收音機'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "開啟收音機和關燈以及打開窗戶",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "開啟收音機和關燈以及打開窗戶",
+    "separated_intents": "開啟收音機 | 關燈 | 打開窗戶",
+    "intent_list": [
+      "開啟收音機",
+      "關燈",
+      "打開窗戶"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'multimedia', 'text': '開啟收音機'}, {'system': 'lighting', 'text': '關燈'}, {'system': 'window', 'text': '打開窗戶'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "開啟導航調亮燈光降低音量",
+    "expected_intents": 3,
+    "actual_intents": 1,
+    "reordered_text": "開啟導航調亮燈光降低音量",
+    "separated_intents": "開啟導航調亮燈光降低音量",
+    "intent_list": [
+      "開啟導航調亮燈光降低音量"
+    ],
+    "language": "chinese",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'navigation', 'text': '開啟導航'}, {'system': 'lighting', 'text': '調亮燈光'}, {'system': 'multimedia', 'text': '降低音量'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "加快雨刷然後關閉窗戶接著播放音樂",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "加快雨刷然後關閉窗戶接著播放音樂",
+    "separated_intents": "加快雨刷 | 關閉窗戶接著 | 播放音樂",
+    "intent_list": [
+      "加快雨刷",
+      "關閉窗戶接著",
+      "播放音樂"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'wiper', 'text': '加快雨刷'}, {'system': 'window', 'text': '關閉窗戶'}, {'system': 'multimedia', 'text': '播放音樂'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "燈光閃爍和開啟導航以及停止音樂",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "燈光閃爍和開啟導航以及停止音樂",
+    "separated_intents": "燈光閃爍 | 開啟導航 | 停止音樂",
+    "intent_list": [
+      "燈光閃爍",
+      "開啟導航",
+      "停止音樂"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'lighting', 'text': '燈光閃爍'}, {'system': 'navigation', 'text': '開啟導航'}, {'system': 'multimedia', 'text': '停止音樂'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "結束聊天開啟導航減慢雨刷",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "結束聊天開啟導航減慢雨刷",
+    "separated_intents": "結束聊天 | 開啟導航 | 減慢雨刷",
+    "intent_list": [
+      "結束聊天",
+      "開啟導航",
+      "減慢雨刷"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'text': '結束聊天'}, {'system': 'navigation', 'text': '開啟導航'}, {'system': 'wiper', 'text': '減慢雨刷'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "打開窗戶然後啟動雨刷接著開始聊天",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "打開窗戶然後啟動雨刷接著開始聊天",
+    "separated_intents": "打開窗戶 | 啟動雨刷 | 開始聊天",
+    "intent_list": [
+      "打開窗戶",
+      "啟動雨刷",
+      "開始聊天"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'window', 'text': '打開窗戶'}, {'system': 'wiper', 'text': '啟動雨刷'}, {'system': 'chat', 'text': '開始聊天'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "結束聊天和增加風速以及開啟導航",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "結束聊天和增加風速以及開啟導航",
+    "separated_intents": "結束聊天 | 增加風速 | 開啟導航",
+    "intent_list": [
+      "結束聊天",
+      "增加風速",
+      "開啟導航"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'chat', 'text': '結束聊天'}, {'system': 'air_conditioning', 'text': '增加風速'}, {'system': 'navigation', 'text': '開啟導航'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "啟動雨刷關閉導航螢幕向下",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "啟動雨刷關閉導航螢幕向下",
+    "separated_intents": "啟動雨刷 | 關閉導航 | 螢幕向下",
+    "intent_list": [
+      "啟動雨刷",
+      "關閉導航",
+      "螢幕向下"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'wiper', 'text': '啟動雨刷'}, {'system': 'navigation', 'text': '關閉導航'}, {'system': 'screen', 'text': '螢幕向下'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "結束聊天然後導航到家接著降低溫度",
+    "expected_intents": 3,
+    "actual_intents": 2,
+    "reordered_text": "結束聊天然後導航到家接著降低溫度",
+    "separated_intents": "結束聊天 |導航到家接著降低溫度",
+    "intent_list": [
+      "結束聊天",
+      "導航到家接著降低溫度"
+    ],
+    "language": "chinese",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'chat', 'text': '結束聊天'}, {'system': 'navigation', 'text': '導航到家'}, {'system': 'air_conditioning', 'text': '降低溫度'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "螢幕向右和停止音樂以及打開窗戶",
+    "expected_intents": 3,
+    "actual_intents": 2,
+    "reordered_text": "螢幕向右和停止音樂以及打開窗戶",
+    "separated_intents": "螢幕向右和停止音樂 | 打開窗戶",
+    "intent_list": [
+      "螢幕向右和停止音樂",
+      "打開窗戶"
+    ],
+    "language": "chinese",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕向右'}, {'system': 'multimedia', 'text': '停止音樂'}, {'system': 'window', 'text': '打開窗戶'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "關閉窗戶開始聊天導航到家",
+    "expected_intents": 3,
+    "actual_intents": 2,
+    "reordered_text": "關閉窗戶開始聊天導航到家",
+    "separated_intents": "關閉窗戶 | 開始聊天導航到家",
+    "intent_list": [
+      "關閉窗戶",
+      "開始聊天導航到家"
+    ],
+    "language": "chinese",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'window', 'text': '關閉窗戶'}, {'system': 'chat', 'text': '開始聊天'}, {'system': 'navigation', 'text': '導航到家'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "螢幕旋轉然後設定目的地接著增加風速",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "螢幕旋轉然後設定目的地接著增加風速",
+    "separated_intents": "螢幕旋轉 | 設定目的地 | 增加風速",
+    "intent_list": [
+      "螢幕旋轉",
+      "設定目的地",
+      "增加風速"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕旋轉'}, {'system': 'navigation', 'text': '設定目的地'}, {'system': 'air_conditioning', 'text': '增加風速'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "減慢雨刷和播放音樂以及開始聊天",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "減慢雨刷和播放音樂以及開始聊天",
+    "separated_intents": "減慢雨刷 | 播放音樂 | 開始聊天",
+    "intent_list": [
+      "減慢雨刷",
+      "播放音樂",
+      "開始聊天"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'wiper', 'text': '減慢雨刷'}, {'system': 'multimedia', 'text': '播放音樂'}, {'system': 'chat', 'text': '開始聊天'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "螢幕向上導航到家降低溫度",
+    "expected_intents": 3,
+    "actual_intents": 1,
+    "reordered_text": "螢幕向上導航到家降低溫度",
+    "separated_intents": "螢幕向上導航到家降低溫度",
+    "intent_list": [
+      "螢幕向上導航到家降低溫度"
+    ],
+    "language": "chinese",
+    "status": "FAIL",
+    "expected_tasks": "[{'system': 'screen', 'text': '螢幕向上'}, {'system': 'navigation', 'text': '導航到家'}, {'system': 'air_conditioning', 'text': '降低溫度'}]"
+  },
+  {
+    "category": "three_intents",
+    "input": "啟動雨刷然後設定目的地接著開始聊天",
+    "expected_intents": 3,
+    "actual_intents": 3,
+    "reordered_text": "啟動雨刷然後設定目的地接著開始聊天",
+    "separated_intents": "啟動雨刷 | 設定目的地 | 開始聊天",
+    "intent_list": [
+      "啟動雨刷",
+      "設定目的地",
+      "開始聊天"
+    ],
+    "language": "chinese",
+    "status": "PASS",
+    "expected_tasks": "[{'system': 'wiper', 'text': '啟動雨刷'}, {'system': 'navigation', 'text': '設定目的地'}, {'system': 'chat', 'text': '開始聊天'}]"
+  }
+]

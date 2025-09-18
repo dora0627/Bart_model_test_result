@@ -1,0 +1,125 @@
+﻿category,input,expected_intents,actual_intents,status,reordered_text,separated_intents,language
+single_intent,開啟窗戶,1,1,PASS,開啟窗戶,開啟窗戶,chinese
+single_intent,raise temperature,1,1,PASS,raise temperature,increase temperature,english
+single_intent,啟動多媒體,1,1,PASS,啟動多媒體,啟動多媒體,chinese
+single_intent,螢幕向右,1,1,PASS,螢幕向右,螢幕向右,chinese
+single_intent,啟動收音機,1,1,PASS,啟動收音機,啟動收音機,chinese
+single_intent,提高雨刷速度,1,1,PASS,提高雨刷速度,提高雨刷速度,chinese
+single_intent,stop multimedia,1,1,PASS,stop multimedia,stop multimedia,english
+single_intent,停止聊天,1,1,PASS,停止聊天,停止聊天,chinese
+single_intent,switch to English,1,1,PASS,switch to English,switch to English,english
+single_intent,decrease temperature,1,1,PASS,decrease temperature,decrease temperature,english
+single_intent,funny story,1,1,PASS,funny story,funny story,english
+single_intent,turn on wipers,1,1,PASS,turn on wipers,turn on wipers,english
+single_intent,flashing lights,1,1,PASS,flashing lights,flashing lights,english
+single_intent,increase fan speed,1,1,PASS,increase fan speed,increase fan speed,english
+single_intent,turn off lights,1,1,PASS,turn off lights,turn off lights,english
+single_intent,begin multimedia,1,1,PASS,begin multimedia,begin multimedia,english
+single_intent,turn down fan speed,1,1,PASS,turn down fan speed,turn down fan speed,english
+single_intent,turn up fan speed,1,1,PASS,turn up fan speed,turn up fan speed,english
+single_intent,turn on color changing effect,1,1,PASS,turn on color changing effect,turn on color changing effect,english
+single_intent,navigation complete,1,1,PASS,navigation complete,navigation complete,english
+single_intent,笑話,1,1,PASS,笑話,笑話,chinese
+single_intent,lower light brightness,1,1,PASS,lower light brightness,lower light brightness,english
+single_intent,關閉空調,1,1,PASS,關閉空調,關閉空調,chinese
+single_intent,設定目的地,1,1,PASS,設定目的地,設定目的地,chinese
+single_intent,開燈,1,1,PASS,開燈,開燈,chinese
+single_intent,減少溫度,1,1,PASS,減少溫度,減少溫度,chinese
+single_intent,提高音量,1,1,PASS,提高音量,提高音量,chinese
+single_intent,螢幕水平,1,1,PASS,螢幕水平,螢幕水平,chinese
+single_intent,move screen down,1,1,PASS,move screen down,move screen down,english
+single_intent,啟動雨刷,1,1,PASS,啟動雨刷,啟動雨刷,chinese
+single_intent,turn off AC,1,1,PASS,turn off AC,turn off AC,english
+single_intent,screen left,1,1,PASS,screen left,screen left,english
+single_intent,turn on air conditioning,1,1,PASS,turn on air conditioning,turn on air conditioning,english
+single_intent,關燈,1,1,PASS,關燈,關燈,chinese
+single_intent,減慢雨刷速度,1,1,PASS,減慢雨刷速度,減慢雨刷速度,chinese
+single_intent,關上窗戶,1,1,PASS,關上窗戶,關上窗戶,chinese
+single_intent,降低燈光亮度,1,1,PASS,降低燈光亮度,降低燈光亮度,chinese
+single_intent,end chat,1,1,PASS,end chat,end chat,english
+single_intent,turn off radio,1,1,PASS,turn off radio,turn off radio,english
+single_intent,打開窗戶,1,1,PASS,打開窗戶,打開窗戶,chinese
+single_intent,dim the lights,1,1,PASS,dim the lights,dim the lights,english
+single_intent,閃爍燈光,1,1,PASS,閃爍燈光,閃爍燈光,chinese
+single_intent,加快雨刷速度,1,1,PASS,加快雨刷速度,加快雨刷速度,chinese
+single_intent,change to Chinese,1,1,PASS,change to Chinese,change to Chinese,english
+single_intent,螢幕右移,1,1,PASS,螢幕右移,螢幕右移,chinese
+single_intent,stop wipers,1,1,PASS,stop wipers,stop wipers,english
+single_intent,turn screen,1,1,PASS,turn screen,turn screen,english
+single_intent,開啟雨刷,1,1,PASS,開啟雨刷,開啟雨刷,chinese
+single_intent,降低音量,1,1,PASS,降低音量,降低音量,chinese
+single_intent,lower temperature,1,1,PASS,lower temperature,lower temperature,english
+two_intents,關燈和關閉收音機,2,2,PASS,關燈和關閉收音機,關燈 | 關閉收音機,chinese
+two_intents,降低音量並且關閉窗戶,2,2,PASS,降低音量並且關閉窗戶,降低音量 | 關閉窗戶,chinese
+two_intents,開始聊天並且打開窗戶,2,2,PASS,開始聊天並且打開窗戶,開始聊天 | 打開窗戶,chinese
+two_intents,turn off AC 關窗戶,2,2,PASS,turn off AC 關窗戶,turn off AC | 關窗戶,english
+two_intents,close the window and stop navigation,2,2,PASS,stop navigation close the window,stop navigation | close the window,english
+two_intents,turn off lights move screen right,2,1,FAIL,move screen right,move screen right,english
+two_intents,start radiothen開始聊天,2,2,PASS,start radiothen開始聊天,start radiothen | 開始聊天,english
+two_intents,screen downas well as開收音機,2,2,PASS,screen downas well as開收音機,screen down | 開收音機,english
+two_intents,啟動雨刷和燈光閃爍,2,2,PASS,啟動雨刷和燈光閃爍,啟動雨刷 | 燈光閃爍,chinese
+two_intents,螢幕向左接著降低溫度,2,2,PASS,螢幕向左接著降低溫度,螢幕向左 | 降低溫度,chinese
+two_intents,啟動雨刷然後關閉導航,2,2,PASS,啟動雨刷然後關閉導航,啟動雨刷 | 關閉導航,chinese
+two_intents,關閉窗戶然後啟動雨刷,2,2,PASS,關閉窗戶然後啟動雨刷,關閉窗戶 | 啟動雨刷,chinese
+two_intents,增加音量還要打開窗戶,2,2,PASS,增加音量還要打開窗戶,增加音量還要 | 打開窗戶,chinese
+two_intents,調亮燈光還有make call,2,2,PASS,調亮燈光還有make call,調亮燈光還 | make call,mixed
+two_intents,開始聊天然後開啟導航,2,2,PASS,開始聊天然後開啟導航,開始聊天 | 開啟導航,chinese
+two_intents,turn on the lights and play music,2,2,PASS,turn on the lights play music,turn on the lights | play music,english
+two_intents,停止雨刷也要關閉導航,2,2,PASS,停止雨刷也要關閉導航,停止雨刷也要 | 關閉導航,chinese
+two_intents,warmer stop chat,2,1,FAIL,warmer stop chat,warmer stop chat,english
+two_intents,關燈和結束聊天,2,2,PASS,關燈和結束聊天,關燈 | 結束聊天,chinese
+two_intents,啟動導航 start chat,2,2,PASS,啟動導航 start chat,啟動導航 | start chat,mixed
+two_intents,導航回家並且close window,2,2,PASS,導航回家並且close window,導航回家 | close window,mixed
+two_intents,調暗燈光還有暫停播放,2,2,PASS,調暗燈光還有暫停播放,調暗燈光還 | 暫停播放,chinese
+two_intents,開啟導航也要結束聊天,2,1,FAIL,開啟導航也要結束聊天,開啟導航也要結束聊天,chinese
+two_intents,make callplus開窗戶,2,2,PASS,make callplus開窗戶,make call | 開窗戶,english
+two_intents,end chatalso螢幕向下,2,2,PASS,end chatalso螢幕向下,end chat | 螢幕向下,english
+two_intents,screen leftplusdim lights,2,2,PASS,screen leftplusdim lights,screen left |dim lights,english
+two_intents,開始播放 開雨刷,2,2,PASS,開始播放 開雨刷,開始播放 | 開雨刷,chinese
+two_intents,螢幕向左同時關冷氣,2,2,PASS,螢幕向左同時關冷氣,螢幕向左 | 關冷氣,chinese
+two_intents,screen leftalso開雨刷,2,2,PASS,screen leftalso開雨刷,screen left | 開雨刷,english
+two_intents,make callas well asplay music,2,2,PASS,play music make call,play music | make call,english
+two_intents,螢幕向下還要關燈,2,2,PASS,螢幕向下還要關燈,螢幕向下還要 | 關燈,chinese
+two_intents,螢幕向左然後打開窗戶,2,2,PASS,螢幕向左然後打開窗戶,螢幕向左 | 打開窗戶,chinese
+two_intents,啟動導航 開雨刷,2,2,PASS,啟動導航 開雨刷,啟動導航 | 開雨刷,chinese
+two_intents,warmerthen調暗燈光,2,1,FAIL,warmerthen調暗燈光,warmerthen調暗燈光,english
+two_intents,開始聊天 stop wiper,2,2,PASS,開始聊天 stop wiper,開始聊天 | stop wiper,mixed
+two_intents,開始聊天然後關閉窗戶,2,2,PASS,開始聊天然後關閉窗戶,開始聊天 | 關閉窗戶,chinese
+two_intents,開始聊天 go home,2,2,PASS,開始聊天 go home,開始聊天 | go home,mixed
+two_intents,開雨刷 start chat,2,1,FAIL,開雨刷 start chat,開雨刷 start chat,english
+two_intents,開始聊天同時螢幕向上,2,2,PASS,開始聊天同時螢幕向上,開始聊天 | 螢幕向上,chinese
+two_intents,開啟收音機並調高溫度,2,2,PASS,開啟收音機並調高溫度,開啟收音機 | 調高溫度,chinese
+two_intents,去公司 screen right,2,1,FAIL,去公司 screen right,尻公司 screen right,english
+two_intents,開始聊天也要打開窗戶,2,2,PASS,開始聊天也要打開窗戶,開始聊天也要 | 打開窗戶,chinese
+two_intents,打開空調以及開始聊天,2,2,PASS,打開空調以及開始聊天,打開空調 | 開始聊天,chinese
+two_intents,導航到家還要關冷氣,2,2,PASS,導航到家還要關冷氣,導航到家還要 | 關冷氣,chinese
+two_intents,燈光調亮 play music,2,2,PASS,燈光調亮 play music,燈光調亮 | play music,mixed
+two_intents,螢幕旋轉接著關冷氣,2,2,PASS,螢幕旋轉接著關冷氣,螢幕旋轉 | 關冷氣,chinese
+two_intents,screen downandvolume down,2,1,FAIL,screen downandvolume down,screen downandvolume down,english
+two_intents,螢幕向下也要降低溫度,2,1,FAIL,螢幕向下也要降低溫度,螢幕向下也要降低溫度,chinese
+two_intents,關閉導航也要開始聊天,2,2,PASS,關閉導航也要開始聊天,關閉導航也要 | 開始聊天,chinese
+two_intents,開始聊天和warmer,2,1,FAIL,開始聊天和warmer,開始聊天和warmer,mixed
+three_intents,開燈播放音樂關閉窗戶,3,3,PASS,開燈播放音樂關閉窗戶,開燈 | 播放音樂 | 關閉窗戶,chinese
+three_intents,開啟導航提高音量開始聊天,3,3,PASS,開啟導航提高音量開始聊天,開啟導航 | 提高音量 | 開始聊天,chinese
+three_intents,關閉空調停止雨刷調亮燈光,3,3,PASS,關閉空調停止雨刷調亮燈光,關閉空調 | 停止雨刷 | 調亮燈光,chinese
+three_intents,螢幕向上開始收音機增加風速,3,2,FAIL,螢幕向上開始收音機增加風速,螢幕向上 | 開始收音機增加風速,chinese
+three_intents,開啟導航打開窗戶增加音量,3,3,PASS,開啟導航打開窗戶增加音量,開啟導航 | 打開窗戶 | 增加音量,chinese
+three_intents,開冷氣然後設定目的地接著調亮燈光,3,3,PASS,開冷氣然後設定目的地接著調亮燈光,開冷氣 | 設定目的地 | 調亮燈光,chinese
+three_intents,結束聊天和減少風速以及螢幕向下,3,3,PASS,結束聊天和減少風速以及螢幕向下,結束聊天 | 減少風速 | 螢幕向下,chinese
+three_intents,螢幕向左開始聊天降低音量,3,2,FAIL,螢幕向左開始聊天降低音量,螢幕向左 | 開始聊天降低音量,chinese
+three_intents,結束聊天然後燈光閃爍接著開啟收音機,3,3,PASS,結束聊天然後燈光閃爍接著開啟收音機,結束聊天 | 燈光閃爍 | 開啟收音機,chinese
+three_intents,開啟收音機和關燈以及打開窗戶,3,3,PASS,開啟收音機和關燈以及打開窗戶,開啟收音機 | 關燈 | 打開窗戶,chinese
+three_intents,開啟導航調亮燈光降低音量,3,1,FAIL,開啟導航調亮燈光降低音量,開啟導航調亮燈光降低音量,chinese
+three_intents,加快雨刷然後關閉窗戶接著播放音樂,3,3,PASS,加快雨刷然後關閉窗戶接著播放音樂,加快雨刷 | 關閉窗戶接著 | 播放音樂,chinese
+three_intents,燈光閃爍和開啟導航以及停止音樂,3,3,PASS,燈光閃爍和開啟導航以及停止音樂,燈光閃爍 | 開啟導航 | 停止音樂,chinese
+three_intents,結束聊天開啟導航減慢雨刷,3,3,PASS,結束聊天開啟導航減慢雨刷,結束聊天 | 開啟導航 | 減慢雨刷,chinese
+three_intents,打開窗戶然後啟動雨刷接著開始聊天,3,3,PASS,打開窗戶然後啟動雨刷接著開始聊天,打開窗戶 | 啟動雨刷 | 開始聊天,chinese
+three_intents,結束聊天和增加風速以及開啟導航,3,3,PASS,結束聊天和增加風速以及開啟導航,結束聊天 | 增加風速 | 開啟導航,chinese
+three_intents,啟動雨刷關閉導航螢幕向下,3,3,PASS,啟動雨刷關閉導航螢幕向下,啟動雨刷 | 關閉導航 | 螢幕向下,chinese
+three_intents,結束聊天然後導航到家接著降低溫度,3,2,FAIL,結束聊天然後導航到家接著降低溫度,結束聊天 |導航到家接著降低溫度,chinese
+three_intents,螢幕向右和停止音樂以及打開窗戶,3,2,FAIL,螢幕向右和停止音樂以及打開窗戶,螢幕向右和停止音樂 | 打開窗戶,chinese
+three_intents,關閉窗戶開始聊天導航到家,3,2,FAIL,關閉窗戶開始聊天導航到家,關閉窗戶 | 開始聊天導航到家,chinese
+three_intents,螢幕旋轉然後設定目的地接著增加風速,3,3,PASS,螢幕旋轉然後設定目的地接著增加風速,螢幕旋轉 | 設定目的地 | 增加風速,chinese
+three_intents,減慢雨刷和播放音樂以及開始聊天,3,3,PASS,減慢雨刷和播放音樂以及開始聊天,減慢雨刷 | 播放音樂 | 開始聊天,chinese
+three_intents,螢幕向上導航到家降低溫度,3,1,FAIL,螢幕向上導航到家降低溫度,螢幕向上導航到家降低溫度,chinese
+three_intents,啟動雨刷然後設定目的地接著開始聊天,3,3,PASS,啟動雨刷然後設定目的地接著開始聊天,啟動雨刷 | 設定目的地 | 開始聊天,chinese
